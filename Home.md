@@ -1,1 +1,1 @@
-Welcome to the Siri-ChatGPT-Automation wiki!
+This project describes how you can add ChatGPT capabilities into Siri to help improve Siri responses and have ChatGPT available at simple voice command. 
