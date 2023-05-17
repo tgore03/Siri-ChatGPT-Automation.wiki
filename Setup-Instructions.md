@@ -15,7 +15,8 @@ This document explains how you can integrate ChatGPT capabilities into Siri.
     - For my model (davinci model with 500 response token limit) defined below, the avg cost per question would be ~$0.12. 
     - Checkout [OpenAI pricing](https://openai.com/pricing) to identify less powerful models or token range to reduce cost per question. 
 4. Goto Billing -> Usage Limits to set hard and soft limits. The hard limits will help you control the max cost per month. 
-Note: You can skip billing setup but can face issues getting the response. 
+
+**Note:** You can skip billing setup but can face issues getting the response. 
 
 
 ## Step 2: Setup OpenAI API
