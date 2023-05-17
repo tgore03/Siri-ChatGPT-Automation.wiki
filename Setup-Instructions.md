@@ -27,6 +27,7 @@ Note: You can skip billing setup but can face issues getting the response.
 1. From your iPhone, click[this Shortcut link](https://www.icloud.com/shortcuts/004925862d064d0a91a07a94e460f9c3) and add the shortcut. 
 2. Rename the shortcut as "Ask GPT". This name becomes the keyword to trigger the shortcut.
 3. Edit the Shortcut and then go to Get content of -> Method -> Header. Replace "YourApiKey" with the API key you copied in step 2.3. The Authorization keyword is required before the APIKey.
+4. Optionally update the model name & token size to reduce cost per question. 
 4. Save the shortcut
 
     ![IMG_5725](https://github.com/tgore03/Siri-ChatGPT-Automation/assets/11209652/1e015bd3-420d-4d5f-b942-5fbcc84064ec)
