@@ -3,7 +3,7 @@ This document explains how you can integrate ChatGPT capabilities into Siri.
 ## Requirements:
 1. OpenAI Account and ChatGPT preview enrollment.
 2. iPhone
-3. Credit Card
+3. (Optionally) Credit Card
 
 ## Step 1: Setup OpenAI Account & its Billing
 1. Goto [ChatGPT](https://openai.com/blog/chatgpt) and sign-up for new account or login to existing OpenAI account. 
