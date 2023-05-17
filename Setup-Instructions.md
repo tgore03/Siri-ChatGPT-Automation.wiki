@@ -28,5 +28,8 @@ Note: You can skip billing setup but can face issues getting the response.
 2. Rename the shortcut as "Ask GPT". This name becomes the keyword to trigger the shortcut.
 3. Edit the Shortcut and then go to Get content of -> Method -> Header. Replace "YourApiKey" with the API key you copied in step 2.3. The Authorization keyword is required before the APIKey.
 4. Save the shortcut
+![IMG_5725](https://github.com/tgore03/Siri-ChatGPT-Automation/assets/11209652/1e015bd3-420d-4d5f-b942-5fbcc84064ec)
+![IMG_5726](https://github.com/tgore03/Siri-ChatGPT-Automation/assets/11209652/01c50e70-e0c8-46de-b016-637ab63b975a)
+![IMG_5727](https://github.com/tgore03/Siri-ChatGPT-Automation/assets/11209652/5d4220a7-5edf-4877-ae4a-69c0df1451d0)
 
 You can now say Siri followed by Ask GPT to trigger the shortcut. Any question you ask now will be forwarded to OpenAI ChatGPT and responses from ChatGPT can spoken back to the user by Siri. 
